@@ -1,0 +1,6 @@
+{
+ "machine": {"kind": "host", "lanes": ["claude", "cpu"], "memory_gb": 64, "note": "Claim it for a shutdown or reboot"},
+ "gpu0": {"kind": "gpu", "id": "0", "host": "machine", "lanes": ["gpu", "gpu0", "local"], "memory_gb": 24,
+          "agent": {"url": "http://127.0.0.1:8095/v1", "model": "YOUR-MODEL", "context": 65536}},
+ "kaggle-gpu": {"kind": "pool", "capacity": 30, "unit": "h", "resets_utc": [5, "00:00"], "lanes": ["kaggle"], "note": "A weekly budget"}
+}

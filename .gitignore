@@ -1,0 +1,10 @@
+# Live state. It can hold private task names, quotes and paths, so it never belongs in the repo.
+board.json*
+log.jsonl
+resources.json
+!examples/resources.json
+.lock
+cursors/
+drafts/
+worker/
+__pycache__/
