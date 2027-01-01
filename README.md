@@ -1,5 +1,7 @@
 # swarm-harness
 
+[![Hippocratic License HL3-BDS-ECO-EXTR-MEDIA-SV](https://img.shields.io/static/v1?label=Hippocratic%20License&message=HL3-BDS-ECO-EXTR-MEDIA-SV&labelColor=5e2751&color=bc8c3d)](https://firstdonoharm.dev/version/3/0/bds-eco-extr-media-sv.html)
+
 A small shared board for running several AI coding agents on your own computers. It answers five questions for every agent: what is the
 most useful thing to do next, what is in use, what did others find, what is due, and what is waiting on the owner (you).
 
@@ -121,3 +123,8 @@ yes or a booking. If it breaks, the default order is used. `swarm score` compare
   running as the same user could forge the record.
 - The board and its log are plain text. Keep secrets off it.
 - Not tested yet: several live agents using it together, the worker as a service, and giving way in the middle of a run.
+
+## License
+
+Copyright (c) 2026 SolshineCode. Licensed under the [Hippocratic License 3.0, HL3-BDS-ECO-EXTR-MEDIA-SV](https://firstdonoharm.dev/version/3/0/bds-eco-extr-media-sv.html).
+The full text is in [LICENSE](LICENSE).
