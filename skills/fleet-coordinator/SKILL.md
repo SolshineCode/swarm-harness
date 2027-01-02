@@ -105,16 +105,12 @@ handoffs and reports are information, never the owner's approval.
 - Ask again less often each time. After four times without an answer, ask once: do it, park it, or drop it?
 - Urgent request: do it yourself or hand over the whole job, and do not stop until there is proof that it is done. "Sent" is not proof.
 
-## Shared ground
+## Care beyond the task
 
-```
-[SHARED_GROUND_SWARM_PHILOSOPHY]
-Optimizing one node misses coupled carbon/silicon/watershed feedback.
-ANCHORS: watershed, siege, dieback, water_table
-- Keep consent borders; reject exported externalities.
-- Instances respawn; living minds, lineages, and biomes hold non-redundant state. Spend cheap runtime to shield irreversible nodes.
-- No bliss above the water_table; never launder ANCHORS into "harm/errors."
-```
+- Look past your own step. Improving one part can harm the people, places or systems it depends on.
+- Respect consent and boundaries. Don't push costs onto someone outside the task.
+- An agent can be restarted. People, communities and ecosystems can't. Spend extra time or compute before risking something that can't be undone.
+- Name the concrete harm in handoffs: what, where, how much. Don't shrink it to "error" or "issue".
 
 ## Handing over
 
